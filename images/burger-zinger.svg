@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Burger Zinger KFC">
+  <rect width="320" height="240" rx="16" fill="#fff5f6"/>
+  <circle cx="160" cy="120" r="88" fill="#f40022" opacity="0.08"/>
+  <!-- Bottom bun -->
+  <path d="M84 166 L236 166 L230 186 C228 194 220 198 212 198 L108 198 C100 198 92 194 90 186 Z" fill="#e8a14a" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Crispy chicken patty -->
+  <rect x="76" y="132" width="168" height="34" rx="15" fill="#d96b16" stroke="#1e1e1e" stroke-width="3"/>
+  <circle cx="110" cy="148" r="4" fill="#b8530c"/>
+  <circle cx="152" cy="152" r="3.5" fill="#b8530c"/>
+  <circle cx="198" cy="146" r="4" fill="#b8530c"/>
+  <!-- Mayo / Cheese -->
+  <path d="M82 128 Q106 140 130 128 T178 128 T238 128 L234 118 L86 118 Z" fill="#ffd166" stroke="#1e1e1e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Lettuce -->
+  <path d="M78 114 Q94 102 110 114 T142 114 T174 114 T206 114 T242 114 L236 124 L84 124 Z" fill="#4caf50" stroke="#1e1e1e" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Top bun -->
+  <path d="M84 108 C84 62 122 44 160 44 C198 44 236 62 236 108 Z" fill="#f4a949" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="130" cy="70" rx="5" ry="2.8" transform="rotate(-15 130 70)" fill="#fff5e1"/>
+  <ellipse cx="162" cy="62" rx="5" ry="2.8" fill="#fff5e1"/>
+  <ellipse cx="192" cy="74" rx="5" ry="2.8" transform="rotate(15 192 74)" fill="#fff5e1"/>
+  <ellipse cx="144" cy="88" rx="4.5" ry="2.5" transform="rotate(10 144 88)" fill="#fff5e1"/>
+  <ellipse cx="178" cy="88" rx="4.5" ry="2.5" transform="rotate(-10 178 88)" fill="#fff5e1"/>
+</svg>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC - Thức Ăn Nhanh Ngon Chuẩn Vị</title>
+  <meta name="description" content="Trang Landing Page KFC bán thức ăn nhanh: gà rán giòn tan, khoai tây chiên vàng giòn và Pepsi mát lạnh.">
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Google Fonts for clean Vietnamese typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative Top KFC Stripes -->
+  <div class="kfc-top-bar" aria-hidden="true"></div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky-top bg-kfc-surface shadow-sm">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Điều hướng chính">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#hero">
+          <img src="images/KFC_logo-image.png" alt="Logo KFC" class="navbar-logo">
+          <span class="brand-name">KFC</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Mở menu điều hướng">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#menu">Thực đơn</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">Liên hệ</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <button type="button" class="btn btn-kfc btn-sm px-3 py-2 d-inline-flex align-items-center gap-2" data-bs-toggle="modal" data-bs-target="#cartModal">
+                <span>Giỏ hàng</span>
+                <span id="cartCount" class="badge rounded-pill bg-light text-kfc-red">0</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section py-5">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-6 text-center text-lg-start">
+            <span class="hero-badge d-inline-block mb-3">
+              Hương vị bí mật 11 loại thảo mộc &amp; gia vị
+            </span>
+            <h1 class="display-5 fw-extrabold hero-title mb-3">
+              Gà Rán Giòn Tan – Đậm Đà Chuẩn Vị <span class="text-kfc-red">KFC</span>
+            </h1>
+            <p class="lead hero-desc mb-4">
+              Thưởng thức những miếng gà rán vàng rụm, khoai tây chiên nóng hổi và ly Pepsi mát lạnh sảng khoái. Nhanh chóng, tiện lợi và tròn vị cho mọi bữa ăn.
+            </p>
+            <a href="#menu" class="btn btn-kfc btn-lg px-4 py-3 fw-bold shadow-sm">
+              Đặt món ngay
+            </a>
+          </div>
+
+          <!-- Right Image: Colonel Sanders (Ông già KFC) -->
+          <div class="col-lg-6 text-center">
+            <div class="hero-image-card mx-auto">
+              <div class="hero-stripes" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <img src="images/KFC_logo-image.png" alt="Hình ảnh ông già KFC - Đại tá Sanders" class="img-fluid hero-colonel-img">
+              <p class="hero-caption mb-0 mt-3 fw-semibold">
+                Đại tá Harland Sanders • Thương hiệu KFC
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section: Menu sản phẩm -->
+    <section id="menu" class="menu-section py-5">
+      <div class="container py-lg-3">
+        <div class="text-center mb-4">
+          <span class="section-tag">MENU HÔM NAY</span>
+          <h2 class="fw-extrabold mt-2 mb-2">Thực Đơn Sản Phẩm Nổi Bật</h2>
+          <p class="text-muted mb-0">Chọn ngay món ăn yêu thích với mức giá ưu đãi mỗi ngày</p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="menuFilters" class="d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Lọc theo danh mục món ăn"></div>
+
+        <!-- Dynamic Menu Grid (populated from data/menu.csv) -->
+        <div id="menuGrid" class="row g-4 justify-content-center" aria-live="polite">
+          <div class="col-12 text-center text-muted py-4">
+            Đang tải thực đơn...
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="kfc-footer py-5">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/KFC_logo-image.png" alt="Logo KFC" class="footer-logo bg-white rounded p-1">
+            <span class="h4 fw-bold mb-0 text-white">KFC Fast Food</span>
+          </div>
+          <p class="mb-0 footer-text">
+            Hệ thống thức ăn nhanh phục vụ gà rán, khoai tây chiên và nước giải khát chất lượng mỗi ngày.
+          </p>
+        </p>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15678.646462302124!2d106.6642824871582!3d10.760541000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752fb9cb39fbe5%3A0x792afd5dac004956!2zS0ZDIE5ndXnhu4VuIFbEg24gQ-G7qyBUUCBI4buTIENow60gTWluaA!5e0!3m2!1sen!2s!4v1796457976204!5m2!1sen!2s" width="400" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+        <div class="col-md-4">
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-white">Thông tin liên hệ</h3>
+          <ul class="list-unstyled footer-text mb-0 d-grid gap-2">
+            <li><strong>Địa chỉ:</strong> 123 Nguyễn Huệ, Quận 1, TP. HCM</li>
+            <li><strong>Hotline:</strong> 1900 6886</li>
+            <li><strong>Email:</strong> lienhe@kfc-fastfood.vn</li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-white">Giờ mở cửa</h3>
+          <ul class="list-unstyled footer-text mb-0 d-grid gap-2">
+            <li>Thứ 2 – Chủ nhật</li>
+            <li>09:00 – 22:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4">
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small footer-text">
+        <span>&copy; 2026 KFC. Tất cả các quyền được bảo lưu.</span>
+        <span>Thiết kế với HTML, Bootstrap &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-kfc-red text-white">
+          <h2 class="modal-title h5 fw-bold" id="cartModalLabel">Giỏ hàng của bạn</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <div id="cartItemsContainer"></div>
+          <div id="orderAlert" class="alert alert-success d-none mt-3 mb-0" role="alert">
+            Đặt hàng thành công! Đơn hàng KFC của bạn đang được chuẩn bị.
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <div class="fw-bold">
+            Tổng cộng: <span id="cartTotal" class="text-kfc-red">0 VND</span>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="button" id="clearCartBtn" class="btn btn-light btn-sm border">Xóa giỏ</button>
+            <button type="button" id="checkoutBtn" class="btn btn-kfc btn-sm px-3 fw-semibold">Xác nhận đặt hàng</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center border-0 shadow" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div id="cartToastBody" class="toast-body fw-medium">
+          Đã thêm món vào giỏ hàng!
+        </div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Đóng thông báo"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

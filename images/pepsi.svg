@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Pepsi mát lạnh">
+  <rect width="320" height="240" rx="16" fill="#fff5f6"/>
+  <circle cx="160" cy="120" r="88" fill="#004b93" opacity="0.08"/>
+  <!-- Straw -->
+  <path d="M168 78 L184 26 L206 20" fill="none" stroke="#f40022" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 78 L184 26 L206 20" fill="none" stroke="#1e1e1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+  <!-- Cup body -->
+  <path d="M108 86 L212 86 L194 208 C193 213 188 216 183 216 L137 216 C132 216 127 213 126 208 Z" fill="#004b93" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cup highlight -->
+  <path d="M118 96 L130 96 L142 206 L133 206 Z" fill="#1e73be" opacity="0.5"/>
+  <!-- Lid -->
+  <path d="M102 74 C102 68 108 64 114 64 L206 64 C212 64 218 68 218 74 L218 84 L102 84 Z" fill="#ffffff" stroke="#1e1e1e" stroke-width="3"/>
+  <rect x="98" y="80" width="124" height="10" rx="5" fill="#f2f2f2" stroke="#1e1e1e" stroke-width="3"/>
+  <!-- Pepsi globe -->
+  <circle cx="160" cy="148" r="28" fill="#ffffff" stroke="#1e1e1e" stroke-width="2.5"/>
+  <path d="M135 142 C146 130 174 156 185 138 A25 25 0 0 0 135 142 Z" fill="#f40022"/>
+  <path d="M134 155 C148 166 172 146 186 154 A25 25 0 0 1 134 155 Z" fill="#004b93"/>
+  <!-- Bubbles -->
+  <circle cx="90" cy="128" r="5" fill="#004b93" opacity="0.25"/>
+  <circle cx="232" cy="112" r="7" fill="#f40022" opacity="0.25"/>
+  <circle cx="226" cy="166" r="4" fill="#004b93" opacity="0.3"/>
+</svg>

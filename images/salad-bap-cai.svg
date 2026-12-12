@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Salad bắp cải Coleslaw">
+  <rect width="320" height="240" rx="16" fill="#fff5f6"/>
+  <circle cx="160" cy="120" r="88" fill="#52b788" opacity="0.1"/>
+  <!-- Salad contents -->
+  <path d="M96 112 C96 76 126 62 160 62 C194 62 224 76 224 112 Z" fill="#d8f3dc" stroke="#1e1e1e" stroke-width="3"/>
+  <path d="M116 90 Q132 78 148 90" fill="none" stroke="#40916c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M164 86 Q180 74 196 86" fill="none" stroke="#f77f00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 104 Q152 94 170 104" fill="none" stroke="#f77f00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M178 102 Q194 94 206 102" fill="none" stroke="#40916c" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cup / Bowl -->
+  <path d="M88 108 L232 108 L210 192 C208 200 200 204 192 204 L128 204 C120 204 112 200 110 192 Z" fill="#ffffff" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="82" y="98" width="156" height="14" rx="7" fill="#f40022" stroke="#1e1e1e" stroke-width="3"/>
+  <rect x="130" y="138" width="60" height="30" rx="6" fill="#f40022"/>
+  <text x="160" y="158" font-family="Arial, sans-serif" font-size="14" font-weight="900" text-anchor="middle" fill="#ffffff">SALAD</text>
+</svg>

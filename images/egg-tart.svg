@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Bánh trứng Egg Tart">
+  <rect width="320" height="240" rx="16" fill="#fff5f6"/>
+  <circle cx="160" cy="120" r="88" fill="#ffb703" opacity="0.12"/>
+  <!-- Tart crust -->
+  <path d="M82 114 L238 114 L218 178 C215 188 206 194 196 194 L124 194 C114 194 105 188 102 178 Z" fill="#d48c46" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Fluted rim -->
+  <ellipse cx="160" cy="114" rx="82" ry="30" fill="#e6a15c" stroke="#1e1e1e" stroke-width="3"/>
+  <!-- Egg custard filling -->
+  <ellipse cx="160" cy="114" rx="64" ry="21" fill="#ffd166" stroke="#1e1e1e" stroke-width="2.5"/>
+  <!-- Caramelized spots -->
+  <ellipse cx="144" cy="110" rx="14" ry="6" fill="#b5651d" opacity="0.55"/>
+  <ellipse cx="182" cy="118" rx="10" ry="4.5" fill="#b5651d" opacity="0.5"/>
+  <circle cx="164" cy="106" r="5" fill="#b5651d" opacity="0.45"/>
+</svg>

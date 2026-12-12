@@ -1,0 +1,18 @@
+﻿id,name,category,price,unit,description,image,is_featured,in_stock
+ga-ran,Gà rán,Gà rán,40000,,"Gà rán giòn rụm bên ngoài, thịt mềm mọng bên trong cùng công thức gia vị trứ danh.",images/ga-ran-minh-hoa.webp,TRUE,TRUE
+ga-ran-cay,Gà rán giòn cay,Gà rán,42000,/miếng,Gà tẩm bột chiên giòn đậm vị cay nồng kích thích vị giác.,images/ảnh gà rán.webp,TRUE,TRUE
+ga-khong-xuong,Gà không xương (3 miếng),Gà rán,45000,/phần,"Ức gà phi lê rút xương chiên giòn vàng rụm, tiện lợi dễ ăn.",images/ga-ran-minh-hoa.webp,FALSE,TRUE
+canh-ga-hot-wings,Cánh gà Hot Wings (3 cái),Gà rán,49000,/phần,"Cánh gà tẩm ướp gia vị cay đặc trưng, lớp vỏ giòn tan hấp dẫn.",images/ảnh gà rán.webp,FALSE,TRUE
+ga-vien-popcorn,Gà viên Popcorn,Gà rán,38000,/hộp,"Những viên gà nhỏ chiên giòn vừa miệng, thích hợp ăn vặt hoặc dùng kèm sốt.",images/ga-ran.svg,FALSE,TRUE
+burger-zinger,Burger Zinger,Burger & Cơm,55000,/cái,Burger phi lê gà giòn cay kết hợp rau xà lách tươi và sốt mayonnaise béo ngậy.,images/burger-zinger.svg,TRUE,TRUE
+burger-tom,Burger Tôm,Burger & Cơm,48000,/cái,Nhân tôm chiên giòn thơm ngọt kẹp cùng bánh mì mềm và sốt tartar chua dịu.,images/burger-tom.svg,FALSE,TRUE
+com-ga-ran,Cơm Gà Rán,Burger & Cơm,48000,/phần,Cơm trắng dẻo thơm ăn kèm 1 miếng gà rán giòn tan và nước sốt đậm đà.,images/com-ga-ran.svg,FALSE,TRUE
+khoai-tay-chien,Khoai tây chiên,Món ăn kèm,20000,,"Khoai tây tươi chiên vàng giòn, thơm bùi nóng hổi, ăn kèm tương ớt hoặc tương cà.",images/khoaitaychien.jpg,TRUE,TRUE
+khoai-tay-nghien,Khoai tây nghiền (Vừa),Món ăn kèm,18000,/phần,Khoai tây nghiền mịn béo ngậy phủ sốt gravy đậm đà chuẩn vị KFC.,images/khoai-tay-chien.svg,FALSE,TRUE
+salad-bap-cai,Salad bắp cải Coleslaw,Món ăn kèm,18000,/phần,Bắp cải và cà rốt thái sợi giòn mát trộn sốt chua ngọt thanh vị.,images/salad-bap-cai.svg,FALSE,TRUE
+banh-trung-egg-tart,Bánh trứng Egg Tart,Tráng miệng,20000,/cái,Vỏ bánh ngàn lớp giòn xốp ôm trọn nhân kem trứng nướng thơm béo.,images/egg-tart.svg,FALSE,TRUE
+pepsi 0 calo,Pepsi 0 calo,Đồ uống,10000,/ly,"Thức uống có ga mát lạnh sảng khoái, giúp bữa tiệc gà rán thêm trọn vẹn.",images/Pepsi.png,TRUE,TRUE
+7up-mat-lanh,7Up chanh mát lạnh,Đồ uống,12000,/ly,Nước ngọt vị chanh tươi mát giúp cân bằng vị béo của món chiên.,images/pepsi.svg,FALSE,TRUE
+combo-ga-ran-1-nguoi,Combo Gà Rán 1 Người,Combo,65000,/combo,"Gồm 1 miếng gà rán, 1 phần khoai tây chiên vừa và 1 ly Pepsi mát lạnh.",images/combo-1-nguoi.svg,TRUE,TRUE
+Sprite,Sprite,Đồ uống,12000,/ly,Nước ngọt vị chanh tươi mát giúp cân bằng vị béo của món chiên.,images/pepsi.svg,FALSE,TRUE
+Cơm chiên,Cơm chiên,Burger & Cơm,48000,/phần,Cơm trắng dẻo thơm ăn kèm 1 miếng gà rán giòn tan và nước sốt đậm đà.,images/com-ga-ran.svg,FALSE,TRUE

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Cơm Gà Rán KFC">
+  <rect width="320" height="240" rx="16" fill="#fff5f6"/>
+  <circle cx="160" cy="120" r="88" fill="#f40022" opacity="0.08"/>
+  <!-- Plate -->
+  <ellipse cx="160" cy="158" rx="108" ry="44" fill="#ffffff" stroke="#1e1e1e" stroke-width="3"/>
+  <ellipse cx="160" cy="154" rx="88" ry="32" fill="#f7f7f7" stroke="#d9d9d9" stroke-width="2"/>
+  <!-- Rice mound -->
+  <path d="M88 152 C88 112 114 96 138 96 C162 96 184 112 184 152 Z" fill="#ffffff" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="122" cy="120" r="2.5" fill="#d9d9d9"/>
+  <circle cx="144" cy="116" r="2.5" fill="#d9d9d9"/>
+  <circle cx="132" cy="134" r="2.5" fill="#d9d9d9"/>
+  <!-- Fried chicken piece -->
+  <g transform="translate(148, 86) rotate(12 44 40)">
+    <path d="M16 42 C10 18 38 6 62 18 C82 28 84 58 62 68 C42 78 20 62 16 42 Z" fill="#d96b16" stroke="#1e1e1e" stroke-width="3"/>
+    <path d="M30 28 C42 22 54 26 58 36" fill="none" stroke="#f7b267" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="42" cy="48" r="3" fill="#b8530c"/>
+    <circle cx="58" cy="44" r="2.5" fill="#b8530c"/>
+  </g>
+  <!-- Garnish -->
+  <circle cx="104" cy="158" r="10" fill="#52b788" stroke="#1e1e1e" stroke-width="2.2"/>
+  <circle cx="212" cy="164" r="9" fill="#f40022" stroke="#1e1e1e" stroke-width="2.2"/>
+</svg>
